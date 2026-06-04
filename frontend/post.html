@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexBlog | Post</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="text-white">
+
+<!-- BACKGROUND -->
+<div class="glow glow-blue"></div>
+<div class="glow glow-purple"></div>
+<div class="glow glow-cyan"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="container-custom">
+
+        <div class="nav-wrapper">
+
+            <h1 class="logo">NexBlog</h1>
+
+            <div class="desktop-menu">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <button class="mobile-btn" id="menuBtn">☰</button>
+
+        </div>
+
+        <div id="mobileMenu" class="mobile-menu hidden">
+            <a href="index.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+</nav>
+
+<!-- ARTICLE -->
+<article class="post">
+
+    <div class="container-custom">
+
+        <!-- HEADER -->
+        <div class="post-header">
+
+            <span class="tag">JavaScript</span>
+
+            <h1 class="post-title">
+                Modern JavaScript Patterns Every Developer Should Know
+            </h1>
+
+            <div class="post-meta">
+                <span>By Safi Ullah</span>
+                <span>•</span>
+                <span>June 2026</span>
+                <span>•</span>
+                <span>8 min read</span>
+            </div>
+
+        </div>
+
+        <!-- FEATURE IMAGE -->
+        <img class="post-image" src="https://picsum.photos/1200/600">
+
+        <!-- CONTENT -->
+        <div class="post-content">
+
+            <p>
+                JavaScript has evolved into one of the most powerful programming languages
+                in the world. Modern development requires understanding patterns that make
+                code scalable and maintainable.
+            </p>
+
+            <h2>1. Module Pattern</h2>
+
+            <p>
+                The module pattern helps you organize code into reusable pieces.
+            </p>
+
+            <pre><code>
+const Module = (() => {
+    let privateVar = "secret";
+
+    return {
+        show() {
+            console.log(privateVar);
+        }
+    };
+})();
+            </code></pre>
+
+            <h2>2. Async/Await</h2>
+
+            <p>
+                Async programming is now easier with modern syntax.
+            </p>
+
+            <pre><code>
+async function fetchData(){
+    const res = await fetch("/api/data");
+    const data = await res.json();
+    return data;
+}
+            </code></pre>
+
+            <h2>Conclusion</h2>
+
+            <p>
+                Mastering these patterns will make your code cleaner, scalable, and production-ready.
+            </p>
+
+        </div>
+
+        <!-- AUTHOR BOX -->
+        <div class="author-box">
+
+            <div>
+                <h3>Safi Ullah</h3>
+                <p>Full Stack Developer & Tech Writer</p>
+            </div>
+
+        </div>
+
+        <!-- RELATED POSTS -->
+        <div class="related">
+
+            <h2>Related Articles</h2>
+
+            <div class="related-grid">
+
+                <div class="related-card">
+                    <img src="https://picsum.photos/400/300?1">
+                    <p>Tailwind UI Mastery</p>
+                </div>
+
+                <div class="related-card">
+                    <img src="https://picsum.photos/400/300?2">
+                    <p>Node.js Backend Guide</p>
+                </div>
+
+                <div class="related-card">
+                    <img src="https://picsum.photos/400/300?3">
+                    <p>MongoDB Tips</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+
+<footer>
+    <div class="container-custom">
+        © 2026 NexBlog. All Rights Reserved.
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

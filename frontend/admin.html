@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - NexBlog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+<!-- NAVBAR -->
+<nav class="flex justify-between items-center px-6 py-4 border-b border-slate-800">
+  <h1 class="font-bold text-xl">Admin Panel</h1>
+
+  <div class="flex gap-6">
+    <a href="index.html">Home</a>
+    <a href="admin.html">Dashboard</a>
+    <a href="blog.html">Blog</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </div>
+</nav>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 p-6">
+
+  <!-- CREATE POST -->
+  <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+    <h2 class="text-xl font-bold mb-4">Create Post</h2>
+
+    <input id="title" placeholder="Title" class="w-full p-2 mb-2 bg-slate-800 rounded">
+    <input id="slug" placeholder="Slug" class="w-full p-2 mb-2 bg-slate-800 rounded">
+    <input id="excerpt" placeholder="Excerpt" class="w-full p-2 mb-2 bg-slate-800 rounded">
+    <textarea id="content" placeholder="Content" class="w-full p-2 mb-3 bg-slate-800 rounded"></textarea>
+
+    <button id="createBtn" class="w-full bg-green-600 py-2 rounded">
+      Publish
+    </button>
+  </div>
+
+  <!-- POSTS LIST -->
+  <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+    <h2 class="text-xl font-bold mb-4">All Posts</h2>
+
+    <div id="postsList"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

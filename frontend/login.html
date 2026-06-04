@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - NexBlog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+<!-- NAVBAR -->
+<nav class="flex justify-between items-center px-6 py-4 border-b border-slate-800">
+  <h1 class="font-bold text-xl">NexBlog</h1>
+
+  <div class="flex gap-6">
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+  </div>
+</nav>
+
+<!-- LOGIN BOX -->
+<div class="flex items-center justify-center h-[90vh]">
+
+  <div class="bg-slate-900 p-8 rounded-xl w-96 border border-slate-800">
+
+    <h1 class="text-2xl font-bold mb-6">Login</h1>
+
+    <input id="email" placeholder="Email"
+      class="w-full p-2 mb-3 bg-slate-800 rounded">
+
+    <input id="password" type="password" placeholder="Password"
+      class="w-full p-2 mb-4 bg-slate-800 rounded">
+
+    <button id="loginBtn"
+      class="w-full bg-blue-600 py-2 rounded hover:bg-blue-700">
+      Login
+    </button>
+
+    <p class="text-sm mt-4 text-slate-400">
+      No account? <a href="register.html" class="text-blue-400">Register</a>
+    </p>
+
+  </div>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
